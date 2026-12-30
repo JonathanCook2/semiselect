@@ -8,7 +8,7 @@
 #' a Gaussian product kernel with a single bandwidth is applied. By default
 #' they are linearly transformed to have an identity sample covariance matrix
 #' (Ahn and Powell, 1993, Section 5); with `scaling = "sd"` each variable is
-#' instead centred and divided by its standard deviation, which leaves the
+#' instead centered and divided by its standard deviation, which leaves the
 #' correlations between them intact. When the selection variables are
 #' strongly correlated, whitening stretches the directions in which they
 #' rarely differ, and `scaling = "sd"` can estimate the probabilities more

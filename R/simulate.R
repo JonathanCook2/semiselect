@@ -8,7 +8,7 @@
 #' The selection function is \eqn{h = \alpha + 0.25x + 0.25z} (`"linear"`),
 #' \eqn{\alpha + 0.25x + 0.05zx} (`"interaction"`), or
 #' \eqn{\alpha + 0.25x + 0.05x^2} (`"quadratic"`), with \eqn{x} and \eqn{z}
-#' independent uniform on \eqn{[-5, 5]}. The constant \eqn{\alpha} centres
+#' independent uniform on \eqn{[-5, 5]}. The constant \eqn{\alpha} centers
 #' \eqn{h} at its sample mean so that about half the sample is selected.
 #' \eqn{u} is standard normal, \eqn{\varepsilon} has variance `sigma2`, and
 #' their correlation is `rho`.

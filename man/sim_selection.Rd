@@ -37,7 +37,7 @@ observed only when \eqn{s = 1\{h(x, z) + u > 0\}}.
 The selection function is \eqn{h = \alpha + 0.25x + 0.25z} (\code{"linear"}),
 \eqn{\alpha + 0.25x + 0.05zx} (\code{"interaction"}), or
 \eqn{\alpha + 0.25x + 0.05x^2} (\code{"quadratic"}), with \eqn{x} and \eqn{z}
-independent uniform on \eqn{[-5, 5]}. The constant \eqn{\alpha} centres
+independent uniform on \eqn{[-5, 5]}. The constant \eqn{\alpha} centers
 \eqn{h} at its sample mean so that about half the sample is selected.
 \eqn{u} is standard normal, \eqn{\varepsilon} has variance \code{sigma2}, and
 their correlation is \code{rho}.

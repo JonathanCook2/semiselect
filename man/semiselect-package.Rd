@@ -8,6 +8,14 @@
 \description{
 Two-step estimators of the slope coefficients of a linear outcome equation observed only for a selected sample. The first step estimates the probability of selection, by random forest, kernel regression or probit; the second removes the selection correction, by Robinson-type partialling out as in Cook and Siddiqui (2020) \doi{10.1111/boer.12222}, by pairwise differences as in Ahn and Powell (1993) \doi{10.1016/0304-4076(93)90111-H}, or by a series approximation in the estimated probability as in Das, Newey and Vella (2003) \doi{10.1111/1467-937X.00236}. Standard errors are obtained by a bootstrap that repeats both steps, or analytically for the kernel and probit pairwise-difference estimators and the probit series estimator.
 }
+\seealso{
+Useful links:
+\itemize{
+  \item \url{https://github.com/JonathanCook2/semiselect}
+  \item Report bugs at \url{https://github.com/JonathanCook2/semiselect/issues}
+}
+
+}
 \author{
 \strong{Maintainer}: Jonathan Cook \email{jacook@uci.edu}
 

@@ -16,6 +16,8 @@ Description: Two-step estimators of the slope coefficients of a linear
     bootstrap that repeats both steps, or analytically for the kernel and
     probit pairwise-difference estimators and the probit series estimator.
 License: GPL-3
+URL: https://github.com/JonathanCook2/semiselect
+BugReports: https://github.com/JonathanCook2/semiselect/issues
 Encoding: UTF-8
 Depends: R (>= 4.1.0)
 Imports:

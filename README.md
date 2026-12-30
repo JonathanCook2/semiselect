@@ -24,6 +24,13 @@ Two combinations have their own functions:
   random forest is suited to selection equations with many variables.
 * `ahn_powell()`: kernel and pairwise, the estimator of Ahn and Powell (1993).
 
+## Installation
+
+```r
+# install.packages("remotes")
+remotes::install_github("JonathanCook2/semiselect")
+```
+
 ## Example
 
 ```r

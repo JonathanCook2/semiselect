@@ -1,0 +1,6 @@
+^.*\.Rproj$
+^\.Rproj\.user$
+^README\.Rmd$
+^dev$
+(^|/)desktop\.ini$
+^cran-comments\.md$
